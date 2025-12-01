@@ -5,7 +5,7 @@ numFound = False
 
 while not numFound:
     user_input = input("enter number between 1-100: ")
-    
+
     try:
         numGuess = int(user_input)
         if numGuess == correctGuess:
