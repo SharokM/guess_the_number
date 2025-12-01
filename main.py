@@ -1,19 +1,16 @@
-from src.utils import greet, calculate_sum
+import random
 
+correctGuess = random.randrange(100)
 
-def main():
-    print("Welcome to your Python project!")
-    print("-" * 30)
-    
-    name = greet("Developer")
-    print(name)
-    
-    result = calculate_sum([1, 2, 3, 4, 5])
-    print(f"Sum of [1, 2, 3, 4, 5] = {result}")
-    
-    print("-" * 30)
-    print("Your Python environment is ready!")
+user_input = input("enter number between 1-100: ")
+numGuess = int(user_input)
 
-
-if __name__ == "__main__":
-    main()
+try:
+    if numGuess == 56:
+        print("you guessed it!")
+    elif numGuess > 56:
+        print("you guessed too high")
+    elif numGuess < 56:
+        print("you guessed too low")
+except ValueError:
+   print("you did not enter a number")
